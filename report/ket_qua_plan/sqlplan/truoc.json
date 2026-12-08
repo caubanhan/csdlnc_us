@@ -1,0 +1,283 @@
+{
+ "KB01": {
+  "lenh": "EXEC dbo.sp_CheckIn_base ?, 'CN01', NULL, ?",
+  "tham_so": [
+   "QR-FLH-0079999",
+   "2026-12-08T18:00:00"
+  ],
+  "ms_client": 65.8,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HOI_VIEN'. Scan count 0, logical reads 6, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 1 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'CHI_NHANH'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'NHAT_KY_CHECKIN'. Scan count 13, logical reads 54810, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 527 ms,  elapsed time = 51 ms.",
+   "Table 'CN_DICH_VU'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'DICH_VU_TIEN_ICH'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'GOI_DICH_VU'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'DANG_KY_GOI'. Scan count 1, logical reads 1010, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 12 ms,  elapsed time = 11 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'Worktable'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'CHI_NHANH'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'DANG_KY_GOI'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'HOI_VIEN'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'NHAT_KY_CHECKIN'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 1 ms,  elapsed time = 1 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 542 ms,  elapsed time = 65 ms."
+  ],
+  "so_plan": 5
+ },
+ "KB02": {
+  "lenh": "EXEC dbo.sp_CheckOut_base ?, ?",
+  "tham_so": [
+   "HV000018",
+   "2026-12-08T18:00:00"
+  ],
+  "ms_client": 90.47,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'NHAT_KY_CHECKIN'. Scan count 13, logical reads 54813, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 674 ms,  elapsed time = 89 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 674 ms,  elapsed time = 89 ms."
+  ],
+  "so_plan": 1
+ },
+ "KB03": {
+  "lenh": "EXEC dbo.sp_ThanhToan_base ?, N'VNPay', NULL, ?",
+  "tham_so": [
+   "HD0220001",
+   "2026-12-08T18:00:00"
+  ],
+  "ms_client": 105.06,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HOA_DON'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'THANH_TOAN'. Scan count 1, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HOA_DON'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'THANH_TOAN'. Scan count 1, logical reads 6, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 1 ms,  elapsed time = 3 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HOA_DON'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 2 ms,  elapsed time = 3 ms.",
+   "Table 'DANG_KY_GOI'. Scan count 1, logical reads 1393, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 51 ms,  elapsed time = 56 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HOA_DON'. Scan count 1, logical reads 3426, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 33 ms,  elapsed time = 34 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HOI_VIEN'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HANG_HOI_VIEN'. Scan count 1, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HANG_HOI_VIEN'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'HOI_VIEN'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 1 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'HOA_DON'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'HOI_VIEN'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'LICH_SU_DIEM'. Scan count 1, logical reads 6, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 1 ms,  elapsed time = 4 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 91 ms,  elapsed time = 104 ms."
+  ],
+  "so_plan": 10
+ },
+ "KB04": {
+  "lenh": "EXEC dbo.sp_TimHoiVien_base 'SDT', ?",
+  "tham_so": [
+   "0800040000"
+  ],
+  "ms_client": 28.36,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'DANG_KY_GOI'. Scan count 1, logical reads 1393, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'HOI_VIEN'. Scan count 1, logical reads 1713, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 28 ms,  elapsed time = 27 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 28 ms,  elapsed time = 27 ms."
+  ],
+  "so_plan": 1
+ },
+ "KB05": {
+  "lenh": "EXEC dbo.sp_DatLichPT_base ?, ?, ?, '10:00:00', ?",
+  "tham_so": [
+   "DK0000247",
+   "NV0001",
+   "2026-12-09",
+   "2026-12-08T18:00:00"
+  ],
+  "ms_client": 20.82,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'LICH_SU_CONG_TAC'. Scan count 1, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'LICH_HEN_PT'. Scan count 1, logical reads 1556, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 12 ms,  elapsed time = 11 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'CHI_NHANH'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'HUAN_LUYEN_VIEN'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'DANG_KY_GOI'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'LICH_HEN_PT'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 2 ms,  elapsed time = 4 ms.",
+   "Table 'DANG_KY_GOI'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 2 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 14 ms,  elapsed time = 20 ms."
+  ],
+  "so_plan": 4
+ },
+ "KB06": {
+  "lenh": "EXEC dbo.sp_LichCuaPT_base ?, ?, ?",
+  "tham_so": [
+   "NV0021",
+   "2026-11-24",
+   "2026-11-30"
+  ],
+  "ms_client": 16.92,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'Worktable'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'HOI_VIEN'. Scan count 0, logical reads 257, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'DANG_KY_GOI'. Scan count 0, logical reads 257, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'LICH_HEN_PT'. Scan count 1, logical reads 1556, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 16 ms,  elapsed time = 16 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 16 ms,  elapsed time = 16 ms."
+  ],
+  "so_plan": 1
+ },
+ "KB07": {
+  "lenh": "EXEC dbo.sp_BaoCaoLapDay_base ?, ?",
+  "tham_so": [
+   "2025-12-01",
+   "2026-12-01"
+  ],
+  "ms_client": 3650.04,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'CHI_NHANH'. Scan count 1, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'NHAT_KY_CHECKIN'. Scan count 13, logical reads 43729, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'Worktable'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'Workfile'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'Worktable'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 32697 ms,  elapsed time = 3525 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 32697 ms,  elapsed time = 3525 ms."
+  ],
+  "so_plan": 1
+ },
+ "KB08": {
+  "lenh": "EXEC dbo.sp_DoanhThuThang_base ?, ?",
+  "tham_so": [
+   "2025-12-01",
+   "2026-12-01"
+  ],
+  "ms_client": 242.52,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'CHI_TIET_BAN_SP'. Scan count 13, logical reads 1113, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'THANH_TOAN'. Scan count 13, logical reads 2877, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'HOA_DON'. Scan count 13, logical reads 3606, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'Worktable'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'Workfile'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 2216 ms,  elapsed time = 241 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 2216 ms,  elapsed time = 241 ms."
+  ],
+  "so_plan": 1
+ },
+ "KB09": {
+  "lenh": "EXEC dbo.sp_HoanThanhBuoiPT_base ?, ?",
+  "tham_so": [
+   "LH0000013",
+   "2026-12-08T18:00:00"
+  ],
+  "ms_client": 3.01,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'LICH_HEN_PT'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'LICH_SU_CONG_TAC'. Scan count 1, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 1 ms,  elapsed time = 0 ms.",
+   "Table 'HUAN_LUYEN_VIEN'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'GOI_DICH_VU'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'DANG_KY_GOI'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 1 ms,  elapsed time = 0 ms.",
+   "Table 'CHI_NHANH'. Scan count 0, logical reads 2, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'LICH_HEN_PT'. Scan count 0, logical reads 3, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 2 ms,  elapsed time = 2 ms."
+  ],
+  "so_plan": 5
+ },
+ "KB10": {
+  "lenh": "EXEC dbo.sp_DoiSoatHoaHong_base '2025-08-01'",
+  "tham_so": [],
+  "ms_client": 13.74,
+  "thong_bao": [
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "SQL Server parse and compile time: \n   CPU time = 0 ms, elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 0 ms,  elapsed time = 0 ms.",
+   "Table 'Worktable'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'LICH_SU_CONG_TAC'. Scan count 1, logical reads 5, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'Workfile'. Scan count 0, logical reads 0, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "Table 'LICH_HEN_PT'. Scan count 1, logical reads 1556, physical reads 0, page server reads 0, read-ahead reads 0, page server read-ahead reads 0, lob logical reads 0, lob physical reads 0, lob page server reads 0, lob read-ahead reads 0, lob page server read-ahead reads 0.",
+   "\n SQL Server Execution Times:\n   CPU time = 12 ms,  elapsed time = 12 ms.",
+   "\n SQL Server Execution Times:\n   CPU time = 12 ms,  elapsed time = 12 ms."
+  ],
+  "so_plan": 1
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "KB01": {
+  "ten": "KB01 – Quét QR vào cổng (check-in)",
+  "reads_truoc": 55845,
+  "reads_sau": 35,
+  "ms_truoc": 65.8,
+  "ms_sau": 7.16
+ },
+ "KB02": {
+  "ten": "KB02 – Check-out một hội viên",
+  "reads_truoc": 54813,
+  "reads_sau": 13,
+  "ms_truoc": 90.47,
+  "ms_sau": 2.52
+ },
+ "KB03": {
+  "ten": "KB03 – Thanh toán hóa đơn, cộng điểm, xét hạng",
+  "reads_truoc": 4859,
+  "reads_sau": 82,
+  "ms_truoc": 105.06,
+  "ms_sau": 13.27
+ },
+ "KB04": {
+  "ten": "KB04 – Tra cứu hội viên theo SĐT",
+  "reads_truoc": 3106,
+  "reads_sau": 8,
+  "ms_truoc": 28.36,
+  "ms_sau": 1.8
+ },
+ "KB05": {
+  "ten": "KB05 – Đặt lịch PT (kiểm tra trùng, trừ buổi)",
+  "reads_truoc": 1571,
+  "reads_sau": 43,
+  "ms_truoc": 20.82,
+  "ms_sau": 6.77
+ },
+ "KB06": {
+  "ten": "KB06 – Lịch của một PT trong 1 tuần",
+  "reads_truoc": 2070,
+  "reads_sau": 519,
+  "ms_truoc": 16.92,
+  "ms_sau": 2.94
+ },
+ "KB07": {
+  "ten": "KB07 – Báo cáo lấp đầy 12 tháng, mọi chi nhánh",
+  "reads_truoc": 43731,
+  "reads_sau": 437,
+  "ms_truoc": 3650.04,
+  "ms_sau": 427.16
+ },
+ "KB08": {
+  "ten": "KB08 – Doanh thu 12 tháng, toàn hệ thống",
+  "reads_truoc": 7596,
+  "reads_sau": 97,
+  "ms_truoc": 242.52,
+  "ms_sau": 11.7
+ },
+ "KB09": {
+  "ten": "KB09 – Hoàn thành buổi PT, chốt chi nhánh dạy và hoa hồng",
+  "reads_truoc": 17,
+  "reads_sau": 32,
+  "ms_truoc": 3.01,
+  "ms_sau": 3.48
+ },
+ "KB10": {
+  "ten": "KB10 – Đối soát hoa hồng PT tháng 2025-08",
+  "reads_truoc": 1561,
+  "reads_sau": 17,
+  "ms_truoc": 13.74,
+  "ms_sau": 2.96
+ }
+}

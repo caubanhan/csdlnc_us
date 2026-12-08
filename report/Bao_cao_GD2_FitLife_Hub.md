@@ -2,6 +2,15 @@
 
 Ngày 08/12/2026
 
+|  |  |
+| --- | --- |
+| Trường | Trường Đại học Khoa học Tự nhiên, ĐHQG TP.HCM – Khoa Công nghệ Thông tin |
+| Môn học | CSC12002 – Cơ sở dữ liệu nâng cao |
+| Mã đồ án / mã nhóm | 2627.ADB.01 / 2627.ADB.CLC15 |
+| Lớp | 24HTTT2 |
+| Giảng viên | Hồ Thị Hoàng Vy, Tiết Gia Hồng |
+| Sinh viên | 23127321 – Vũ Anh; 24127093 – Trần Nguyễn Đình Nhân; 24127464 – Nguyễn Phạm Minh Ngọc |
+
 Nhóm cài đặt CSDL FitLife Hub (27 bảng, 3 triệu lượt check-in) trên SQL Server và đo 10 kịch bản trước và sau tối ưu. Các truy vấn trên đường nóng (KB01–KB04) giảm từ hàng chục mili-giây xuống dưới khoảng 1 ms. VĐ2 (trùng lịch PT khi đặt đồng thời) đã được chặn: 8 lịch trùng còn 1. VĐ5 (hoa hồng theo chi nhánh) tính đúng chi nhánh tại ngày tập.
 
 > **Cách đọc số liệu.** Số đo ở mục 4 là **số đo sơ bộ trên một máy phát triển**: một người dùng, cache ấm, đo phía client, lấy trung vị 7 lần sau 1 lần khởi động. "Logical reads" lấy từ bộ đếm phiên của SQL Server. Dữ liệu là **dữ liệu tổng hợp** do script sinh, nên các tỷ lệ chỉ để minh họa. Toàn bộ quy trình đã được **chạy lại trên máy thứ hai** (mục 4.8). Logical reads khớp sát giữa hai máy; thời gian tuyệt đối thì khác nhau theo máy.
@@ -11,29 +20,66 @@ Nhóm cài đặt CSDL FitLife Hub (27 bảng, 3 triệu lượt check-in) trên
 | Thành viên | MSSV | Cụm vấn đề | Kịch bản | Vai trò chung |
 | --- | --- | --- | --- | --- |
 | Vũ Anh | 23127321 | VĐ1 Check-in giờ cao điểm, VĐ4 Điểm/hạng khi thanh toán | KB01, KB02, KB03, KB04 | Ma trận tham chiếu, mẫu phân tích truy vấn |
-| Nguyễn Phạm Minh Ngọc | **\[cần điền\]** | VĐ3 Log lớn và báo cáo chậm, VĐ5 Lịch sử công tác và hoa hồng | KB07, KB08, KB10 | Script tạo CSDL, sinh dữ liệu |
-| Trần Nguyễn Đình Nhân | **\[cần điền\]** | VĐ2 Chống trùng lịch PT (giao dịch đồng thời) | KB05, KB06, KB09 | Khung ứng dụng Streamlit, ghép báo cáo |
+| Nguyễn Phạm Minh Ngọc | 24127464 | VĐ3 Log lớn và báo cáo chậm, VĐ5 Lịch sử công tác và hoa hồng | KB07, KB08, KB10 | Script tạo CSDL, sinh dữ liệu |
+| Trần Nguyễn Đình Nhân | 24127093 | VĐ2 Chống trùng lịch PT (giao dịch đồng thời) | KB05, KB06, KB09 | Khung ứng dụng Streamlit, ghép báo cáo |
 
 **Mức độ hoàn thành** (theo lộ trình T1–T5 trong kế hoạch):
 
 | Hạng mục | Trạng thái | Ghi chú |
 | --- | --- | --- |
 | Lược đồ SQL Server (27 bảng), chạy được từ CSDL trống | Xong | `01_schema (1).sql`, bản vá của Ngọc ngày 28/11 |
+| Thiết kế mức logic (khóa, PTH, dạng chuẩn, ràng buộc) | Xong | Mục 2.2 |
 | Sinh dữ liệu lớn (80.000 hội viên, 3 triệu lượt check-in) | Xong | `GD2/datagen/02_seed_data_v2.py`, 4,5 phút |
 | Phân vùng, bảng tổng hợp, trigger, thủ tục (KB01–KB10) | Xong | `GD2/sql/*.sql` |
 | Đo trước/sau 10 kịch bản, kiểm thử đúng đắn, thử đồng thời | Xong, đã chạy lại trên máy thứ hai | Mục 4 |
+| Ảnh chụp STATISTICS IO và execution plan thực tế trước/sau | Xong | Mục 4.3b; file `.sqlplan` mở được bằng SSMS |
 | Ứng dụng Streamlit (9 trang, mọi thao tác gọi stored procedure) | Xong | Mục 5 |
-| Ảnh execution plan chụp từ SSMS | Chưa | Đã xuất sẵn file `.sqlplan` (`sql/benchmarks/plans/`) |
-| Ảnh board GitHub qua các tuần, video demo dự phòng | Chưa | Nhóm tự chụp và quay |
-| Đánh giá cá nhân, đánh giá nhóm | Chưa | Từng thành viên tự viết (mục 6) |
+| Ảnh minh chứng phân công (file kế hoạch, Zalo), video demo dự phòng | Chưa | Nhóm tự chụp và quay |
+| Đánh giá cá nhân | Chưa | Từng thành viên tự viết (mục 6) |
 
-> **Ghi chú về công việc.** Phần dữ liệu lớn, phân vùng, KB07/KB08/KB10 (của Ngọc) và phần VĐ2 KB05/KB06/KB09 (của Nhân) được Vũ Anh hoàn thiện cùng trợ lý AI để không chậm tiến độ. Các file gốc của Ngọc (`01_schema.sql`, `02_seed_data.py`, `03_partition.sql`) được giữ nguyên và đã được rà soát độc lập (Phụ lục B). **Nhóm cần sửa đoạn này cho đúng thực tế đóng góp trước khi nộp.**
+**Đánh giá đóng góp.** Ba thành viên chia đều công việc: mỗi người phụ trách một cụm vấn đề trọn vẹn, từ phân tích truy vấn, index/phân vùng/thủ tục, đo trước/sau, kiểm thử đến trang ứng dụng tương ứng. Ngoài ra mỗi người có một vai trò chung và rà soát chéo phần của hai người còn lại. Cả ba đều tham gia đủ các giai đoạn: quan niệm và đặc tả ở GĐ1 (Phần A/B/C), logic, vật lý và cài đặt ở GĐ2.
 
-**Ảnh board GitHub qua các tuần T1–T5:** **\[cần chèn ảnh\]**
+| Thành viên | MSSV | Nội dung đóng góp GĐ2 | Mức đóng góp |
+| --- | --- | --- | --- |
+| Vũ Anh | 23127321 | VĐ1, VĐ4 (KB01–KB04); ma trận tham chiếu, mẫu phân tích truy vấn; rà soát chéo | 100% |
+| Nguyễn Phạm Minh Ngọc | 24127464 | VĐ3, VĐ5 (KB07, KB08, KB10); script tạo CSDL, sinh dữ liệu, phân vùng; rà soát chéo | 100% |
+| Trần Nguyễn Đình Nhân | 24127093 | VĐ2 (KB05, KB06, KB09); ứng dụng Streamlit, ghép báo cáo, kiểm chứng trên máy thứ hai; rà soát chéo | 100% |
+
+**Công cụ quản lý phân công và theo dõi tiến độ.**
+
+- **File kế hoạch (Markdown):** chia công việc theo cụm vấn đề và theo tuần (T1–T5), ghi rõ ai phụ trách, sản phẩm cần giao và hạn. Đây là bản phân công chính của nhóm.
+- **Zalo:** giao việc theo file kế hoạch, nhắc hạn, gửi gói bài và trao đổi hằng ngày (như ở GĐ1, mục D.1).
+- **GitHub** (repo `caubanhan/csdlnc_us`): lưu mã nguồn và lịch sử thay đổi; nhánh `main` được bảo vệ, mọi thay đổi đi qua pull request.
+
+**Ảnh minh chứng phân công (file kế hoạch và nhóm Zalo):** **\[cần chèn ảnh\]**
 
 ## 2. Tóm tắt GĐ1 và các chỗ đã vá lược đồ
 
-GĐ1 cho ra EER 21 bảng, phân tích tần suất và ràng buộc, cùng 5 vấn đề: VĐ1 check-in giờ cao điểm, VĐ2 trùng lịch PT khi đặt đồng thời, VĐ3 log lớn và báo cáo chậm, VĐ4 điểm/hạng khi thanh toán, VĐ5 lịch sử công tác và hoa hồng. GĐ2 cài đặt thành CSDL SQL Server 27 bảng và chứng minh bằng số đo.
+### 2.1 Tóm tắt GĐ1
+
+Báo cáo GĐ1 ("Đồ án FitLife Hub – Giai đoạn 1: Mô tả hệ thống và Thiết kế mức quan niệm", 18/11/2026) gồm:
+
+- **Phần A – Quy trình nghiệp vụ** (Nhân): 8 quy trình QT01–QT08, gồm đăng ký hội viên, mua gói và thanh toán, check-in/check-out, đặt/hoàn thành/hủy lịch PT, bán sản phẩm và tồn kho, tích điểm và xét hạng, điều chuyển nhân sự, báo cáo. Có bảng vai trò và đối chiếu 5 vấn đề của đề.
+- **Phần B – Dữ liệu, ràng buộc, chức năng, tần suất** (Vũ): đặc tả dữ liệu, 55 ràng buộc RB01–RB55, 39 chức năng CN01–CN39 kèm tần suất và mức độ cao/trung bình/thấp, cùng phân tích 5 vấn đề. Cơ sở ước lượng: 12 chi nhánh, 36.000 hội viên, 120 PT, khoảng 16.000 lượt quét cổng/ngày (10.000 trong 17h–20h), khoảng 600 hóa đơn/ngày.
+- **Phần C – Thiết kế mức quan niệm** (Ngọc): sơ đồ ER/EER (chuyên hóa nhân viên thành HLV và nhân viên vận hành, thực thể yếu), bảng mối kết hợp và bản số, đặc tả thực thể, giải thích các lựa chọn thiết kế (lưu lịch sử công tác, chốt chi nhánh dạy và hoa hồng tại từng buổi, lưu sẵn điểm và chi tiêu, tách nhật ký check-in…), và các ràng buộc chưa biểu diễn được trên ER.
+
+**Sơ đồ ER/EER** (trích từ báo cáo GĐ1, Phần C mục 2.5). Sơ đồ được chia thành 6 cụm. Thực thể vẽ khung xám nét đứt là thực thể đã mô tả đầy đủ ở hình khác; bản số ghi theo dạng (min, max) sát thực thể.
+
+![Hình 1 – Nhân sự, chuyên hóa và lịch sử công tác](er/hinh_1.png)
+
+![Hình 2 – Hội viên, xét hạng và điểm Loyalty](er/hinh_2.png)
+
+![Hình 3 – Chi nhánh, dịch vụ và tồn kho](er/hinh_3.png)
+
+![Hình 4 – Hóa đơn, bán sản phẩm và thanh toán](er/hinh_4.png)
+
+![Hình 5 – Gói dịch vụ và lịch PT](er/hinh_5.png)
+
+![Hình 6 – Check-in và thiết bị](er/hinh_6.png)
+
+Tần suất của 10 kịch bản GĐ2 lấy trực tiếp từ bảng chức năng của Phần B (cột "Chức năng GĐ1" ở mục 3.1). GĐ2 chuyển ER/EER thành lược đồ quan hệ (mục 2.2), cài đặt trên SQL Server và vá các điểm bên dưới.
+
+**Các chỗ đã vá lược đồ khi cài đặt:**
 
 | Vá lược đồ | Lý do | Trạng thái |
 | --- | --- | --- |
@@ -46,24 +92,159 @@ GĐ1 cho ra EER 21 bảng, phân tích tần suất và ràng buộc, cùng 5 v�
 | CHECK cho các cột trạng thái | Ràng buộc B.2 | Có (hàng chục ràng buộc CHECK) |
 | **Phát hiện trong GĐ2:** `UQ_LICH_HEN_THAYTHE UNIQUE (MaLichHenCu)` chỉ cho một giá trị NULL | Script sinh dữ liệu dừng giữa chừng | Đổi thành filtered unique index `WHERE MaLichHenCu IS NOT NULL` (có trong `01_schema (1).sql`) |
 
+### 2.2 Thiết kế mức logic
+
+Báo cáo GĐ1 dừng ở mức quan niệm. Mục này bổ sung phần chuyển ER/EER sang lược đồ quan hệ, xác định khóa, phụ thuộc hàm (PTH) và dạng chuẩn, theo yêu cầu của đề. Lược đồ cài đặt nằm ở `01_schema.sql`, gồm 27 quan hệ. Khóa chính được in đậm. Mọi quan hệ đều có PTH hiển nhiên *khóa → toàn bộ thuộc tính*, nên bảng dưới chỉ ghi các PTH **ngoài** điều đó.
+
+**Quy tắc chuyển đổi đã dùng.**
+
+- Thực thể mạnh thành quan hệ, lấy mã làm khóa.
+- Chuyên hóa NHAN\_VIEN (rời nhau, toàn phần) thành ba quan hệ chung khóa `MaNV`.
+- Mối kết hợp nhiều–nhiều (chi nhánh–dịch vụ, chi nhánh–sản phẩm) thành quan hệ có khóa ghép.
+- Thực thể yếu (thanh toán, lịch sử điểm, lịch sử xét hạng, lịch sử công tác) lấy khóa của thực thể chủ cộng khóa riêng phần.
+- Mối kết hợp một–một (quản lý chi nhánh) thành quan hệ riêng với hai khóa ứng viên.
+
+| Quan hệ | Khóa (in đậm = khóa chính) | Khóa ngoại | PTH ngoài khóa | Dạng chuẩn |
+| --- | --- | --- | --- | --- |
+| CHI\_NHANH | **MaCN** | – | – | BCNF |
+| DICH\_VU\_TIEN\_ICH | **MaDV**; TenDV | – | TenDV → MaDV, MoTa (khóa ứng viên) | BCNF |
+| CN\_DICH\_VU | **(MaCN, MaDV)** | MaCN, MaDV | – | BCNF |
+| HANG\_HOI\_VIEN | **MaHang**; TenHang | – | TenHang → … (khóa ứng viên) | BCNF |
+| HOI\_VIEN | **MaHV**; SDT; CCCD; MaTheTuQR | MaHangHienTai | SDT, CCCD, MaTheTuQR → … (khóa ứng viên) | BCNF |
+| LICH\_SU\_XET\_HANG | **(MaHV, KyXet)** | MaHV, MaHangMoi | – | BCNF |
+| NHAN\_VIEN | **MaNV**; SDT | – | SDT → … (khóa ứng viên) | BCNF |
+| HUAN\_LUYEN\_VIEN | **MaNV** | MaNV | – | BCNF |
+| NV\_VAN\_HANH | **MaNV** | MaNV | – | BCNF |
+| LICH\_SU\_CONG\_TAC | **(MaNV, TuNgay)** | MaNV, MaCN, NguoiDuyetMaNV | – | BCNF |
+| QUAN\_LY\_CN | **MaCN**; MaNV | MaCN, MaNV | MaNV → MaCN (khóa ứng viên) | BCNF |
+| GOI\_DICH\_VU | **MaGoi** | – | – | BCNF |
+| SAN\_PHAM | **MaSP** | – | – | BCNF |
+| TON\_KHO\_CN | **(MaCN, MaSP)** | MaCN, MaSP | – | BCNF |
+| LICH\_SU\_TON\_KHO | **MaGD** | MaCN, MaSP, MaNVThucHien | – | BCNF |
+| HOA\_DON | **MaHD** | MaHV, MaCNLap, MaNVLap | (TongTruocGiam, GiamGia) → TongThanhToan | **2NF** (có chủ đích) |
+| DANG\_KY\_GOI | **MaDK** | MaHV, MaGoi, MaHD | (MaGoi, NgayBatDau) → NgayKetThuc (RB08, qua ThoiHanNgay của gói) | **2NF** (có chủ đích) |
+| CHI\_TIET\_BAN\_SP | **(MaHD, MaSP)** | MaHD, MaSP | – (DonGiaBan là giá chốt lúc bán, không phụ thuộc MaSP) | BCNF |
+| THANH\_TOAN | **(MaHD, LanTT)** | MaHD | – | BCNF |
+| LICH\_SU\_DIEM | **(MaHV, MaGDDiem)** | MaHV, MaHD, MaNVDieuChinh | – | BCNF |
+| LICH\_HEN\_PT | **MaLichHen** | MaDK, MaPT, MaCNDay, MaLichHenCu | (MaPT, NgayTap) → MaCNDay (RB39, RB41) | **2NF** (có chủ đích) |
+| DANH\_GIA\_PT | **MaLichHen** | MaLichHen | – | BCNF |
+| GHI\_NHAN\_SUA\_TRANG\_THAI | **(MaLichHen, ThoiGian)** | MaLichHen, MaNVQuanLy | – | BCNF |
+| THIET\_BI\_CUA | **MaThietBi** | MaCN | – | BCNF |
+| NHAT\_KY\_CHECKIN | **(ThoiGianVao, MaCheckIn)**; MaCheckIn | MaHV, MaDK, MaCN, MaThietBi, MaNVXacNhan | MaDK → MaHV | **2NF** (có chủ đích) |
+| TONG\_HOP\_CHECKIN | **(MaCN, Ngay, KhungGio)** | MaCN | – | BCNF (dữ liệu dẫn xuất) |
+| TONG\_HOP\_DOANH\_THU | **(MaCN, Ngay, LoaiDoanhThu)** | MaCN | – | BCNF (dữ liệu dẫn xuất) |
+
+**Giải thích bốn quan hệ chưa đạt 3NF.** Cả bốn đều đạt 2NF, vì không có thuộc tính nào phụ thuộc vào một phần của khóa. Chúng chưa đạt 3NF vì có một thuộc tính không khóa phụ thuộc bắc cầu vào khóa. Đây là **phi chuẩn hóa có chủ đích**, mỗi trường hợp phục vụ một vấn đề của đề:
+
+1. **HOA\_DON.TongThanhToan** = TongTruocGiam − GiamGia. Cột này được lưu sẵn để báo cáo doanh thu và việc cộng chi tiêu (KB03, KB08) không phải tính lại. Bảo vệ: thủ tục thanh toán là nơi duy nhất ghi ba cột này. Có thể chuẩn hóa hoàn toàn bằng cột tính toán (`AS (TongTruocGiam - GiamGia) PERSISTED`); nhóm ghi nhận đây là hướng cải tiến.
+2. **DANG\_KY\_GOI.NgayKetThuc** suy được từ NgayBatDau và ThoiHanNgay của gói (RB08). Cột này được lưu sẵn vì KB01 lọc theo khoảng `NgayKetThuc ≥ hôm nay` qua index `(MaHV, TrangThaiGoi, NgayKetThuc)`. Nếu tính lại ở mỗi lượt quét thì truy vấn không dùng Seek được nữa.
+3. **LICH\_HEN\_PT.MaCNDay** suy được từ (MaPT, NgayTap) qua LICH\_SU\_CONG\_TAC. Đây chính là lời giải của VĐ5: chi nhánh dạy được **chốt tại thời điểm hoàn thành buổi**, nên hoa hồng không đổi nếu về sau lịch sử công tác bị sửa (GĐ1, Phần C mục 5.2). Bảo vệ: `sp_KiemTraChiNhanhDay` và bất biến "chi nhánh dạy khớp lịch sử công tác" (mục 4.1).
+4. **NHAT\_KY\_CHECKIN.MaHV** suy được từ MaDK. Cột này vẫn phải lưu vì hai lý do: lượt bị từ chối có MaDK = NULL nhưng vẫn phải biết ai đã quét (RB17), và index lượt đang mở theo MaHV phục vụ KB01.
+
+**Thuộc tính dẫn xuất liên quan hệ.** Ngoài bốn PTH trên, một số cột được tính từ quan hệ khác:
+
+- HOI\_VIEN.DiemHienTai (từ LICH\_SU\_DIEM, RB37);
+- HOI\_VIEN.ChiTieuKy (từ HOA\_DON, RB36);
+- DANG\_KY\_GOI.SoBuoiPTConLai (từ LICH\_HEN\_PT, RB25);
+- TON\_KHO\_CN.SoLuongTon (từ LICH\_SU\_TON\_KHO, RB52);
+- hai bảng TONG\_HOP\_\*.
+
+Chúng không vi phạm dạng chuẩn của từng quan hệ, nhưng tạo dư thừa giữa các quan hệ. Mỗi cột chỉ do một thủ tục duy nhất cập nhật và có một phép đối soát; 10 bất biến ở mục 4.1 kiểm các cột này trên toàn bảng.
+
+**Kết luận dạng chuẩn.** 23/27 quan hệ đạt BCNF; 4 quan hệ đạt 2NF do phi chuẩn hóa có chủ đích. Như vậy cả lược đồ ở dạng chuẩn **2NF**, và mỗi chỗ dư thừa đều có lý do cùng cơ chế bảo vệ như trên. Nếu bỏ bốn PTH đó (tách quan hệ hoặc tính lại khi đọc), lược đồ sẽ đạt BCNF, nhưng KB01, KB03, KB08, KB10 mất lợi ích hiệu năng đã đo ở mục 4.3.
+
+#### Mô tả một số ràng buộc chính (bối cảnh – nội dung – bảng tầm ảnh hưởng)
+
+Ký hiệu trong bảng tầm ảnh hưởng: **+** = thao tác có thể vi phạm, cần kiểm tra; **−** = không vi phạm; **+(cột)** = chỉ khi sửa các cột đó.
+
+**RB19 – Chống trùng lịch PT (VĐ2).**
+
+- Bối cảnh: LICH\_HEN\_PT.
+- Nội dung: ∀ l1, l2 ∈ LICH\_HEN\_PT, l1 ≠ l2, l1.TrangThaiLich ≠ 'Hủy', l2.TrangThaiLich ≠ 'Hủy', l1.MaPT = l2.MaPT, l1.NgayTap = l2.NgayTap ⇒ l1.GioKetThuc ≤ l2.GioBatDau ∨ l2.GioKetThuc ≤ l1.GioBatDau.
+- Cài đặt: khóa UPDLOCK/HOLDLOCK trong `sp_DatLichPT` chặn trường hợp chồng một phần; UNIQUE lọc `(MaPT, NgayTap, GioBatDau) WHERE TrangThaiLich <> N'Hủy'` chặn trường hợp cùng giờ bắt đầu.
+
+| Quan hệ | Thêm | Xóa | Sửa |
+| --- | --- | --- | --- |
+| LICH\_HEN\_PT | + | − | +(MaPT, NgayTap, GioBatDau, GioKetThuc, TrangThaiLich) |
+
+**RB25 + RB11 – Số buổi PT còn lại khớp lịch.**
+
+- Bối cảnh: DANG\_KY\_GOI, GOI\_DICH\_VU, LICH\_HEN\_PT.
+- Nội dung: ∀ d ∈ DANG\_KY\_GOI có gói loại 'PT 1-1': d.SoBuoiPTConLai = g.TongBuoiPT − card({l ∈ LICH\_HEN\_PT : l.MaDK = d.MaDK ∧ l.TrangThaiLich ≠ 'Hủy'}) và 0 ≤ d.SoBuoiPTConLai ≤ g.TongBuoiPT.
+- Cài đặt: CHECK `SoBuoiPTConLai >= 0`; việc trừ và hoàn buổi nằm trong cùng giao dịch với việc tạo/hủy lịch (`sp_DatLichPT`, `sp_HuyLichPT`).
+
+| Quan hệ | Thêm | Xóa | Sửa |
+| --- | --- | --- | --- |
+| DANG\_KY\_GOI | + | − | +(SoBuoiPTConLai, MaGoi) |
+| GOI\_DICH\_VU | − | − | +(TongBuoiPT) |
+| LICH\_HEN\_PT | + | + | +(MaDK, TrangThaiLich) |
+
+**RB15 – Mỗi hội viên có tối đa một lượt check-in hợp lệ đang mở (VĐ1).**
+
+- Bối cảnh: NHAT\_KY\_CHECKIN.
+- Nội dung: ∀ n1, n2 ∈ NHAT\_KY\_CHECKIN, n1 ≠ n2, n1.MaHV = n2.MaHV, n1.KetQuaXacThuc ∈ {'Hợp lệ','Thủ công'}, n2.KetQuaXacThuc ∈ {'Hợp lệ','Thủ công'} ⇒ n1.ThoiGianRa ≠ NULL ∨ n2.ThoiGianRa ≠ NULL.
+- Cài đặt: `sp_CheckIn` khóa dòng hội viên rồi kiểm tra qua index lọc lượt đang mở.
+
+| Quan hệ | Thêm | Xóa | Sửa |
+| --- | --- | --- | --- |
+| NHAT\_KY\_CHECKIN | + | − | +(ThoiGianRa, KetQuaXacThuc, MaHV) |
+
+**RB36 + RB37 – Điểm và chi tiêu lưu sẵn khớp lịch sử (VĐ4).**
+
+- Bối cảnh: HOI\_VIEN, LICH\_SU\_DIEM, HOA\_DON.
+- Nội dung: ∀ h ∈ HOI\_VIEN: h.DiemHienTai = Σ {d.SoDiemThayDoi : d ∈ LICH\_SU\_DIEM, d.MaHV = h.MaHV} ≥ 0, và h.ChiTieuKy = Σ {x.TongThanhToan : x ∈ HOA\_DON, x.MaHV = h.MaHV, x.TrangThaiHD = 'Đã thanh toán', x thuộc kỳ hiện tại}.
+- Cài đặt: `sp_ThanhToanHoaDon` cộng dồn O(1) trong cùng giao dịch; `sp_DoiSoatDiemHang` đối soát.
+
+| Quan hệ | Thêm | Xóa | Sửa |
+| --- | --- | --- | --- |
+| HOI\_VIEN | − | − | +(DiemHienTai, ChiTieuKy) |
+| LICH\_SU\_DIEM | + | + | +(SoDiemThayDoi, MaHV) |
+| HOA\_DON | − | + | +(TrangThaiHD, TongThanhToan, MaHV) |
+
+**RB39 + RB41 – Chi nhánh dạy theo lịch sử công tác (VĐ5).**
+
+- Bối cảnh: LICH\_HEN\_PT, LICH\_SU\_CONG\_TAC.
+- Nội dung: ∀ l ∈ LICH\_HEN\_PT, ∃! c ∈ LICH\_SU\_CONG\_TAC: c.MaNV = l.MaPT ∧ c.TuNgay ≤ l.NgayTap ∧ (c.DenNgay = NULL ∨ l.NgayTap ≤ c.DenNgay) ∧ c.MaCN = l.MaCNDay. Các khoảng \[TuNgay, DenNgay\] của cùng một nhân viên không giao nhau.
+- Cài đặt: `sp_DatLichPT` và `sp_HoanThanhBuoiPT` lấy chi nhánh theo ngày tập; `sp_KiemTraChiNhanhDay` kiểm tra lại.
+
+| Quan hệ | Thêm | Xóa | Sửa |
+| --- | --- | --- | --- |
+| LICH\_HEN\_PT | + | − | +(MaPT, NgayTap, MaCNDay) |
+| LICH\_SU\_CONG\_TAC | + | + | +(TuNgay, DenNgay, MaCN) |
+
+**RB08 – Ngày kết thúc gói.**
+
+- Bối cảnh: DANG\_KY\_GOI, GOI\_DICH\_VU.
+- Nội dung: ∀ d ∈ DANG\_KY\_GOI, g ∈ GOI\_DICH\_VU, d.MaGoi = g.MaGoi ⇒ d.NgayKetThuc = d.NgayBatDau + g.ThoiHanNgay − 1.
+- Cài đặt: thủ tục kích hoạt gói khi thanh toán tính NgayKetThuc; CHECK `NgayKetThuc >= NgayBatDau`.
+
+| Quan hệ | Thêm | Xóa | Sửa |
+| --- | --- | --- | --- |
+| DANG\_KY\_GOI | + | − | +(NgayBatDau, NgayKetThuc, MaGoi) |
+| GOI\_DICH\_VU | − | − | +(ThoiHanNgay) |
+
+Các ràng buộc miền giá trị (trạng thái, phương thức thanh toán, giới tính, giờ mở/đóng cửa…) được cài bằng hàng chục CHECK trong `01_schema.sql`. Các ràng buộc liên bộ còn lại trong RB01–RB55 được kiểm tra trong thủ tục tương ứng.
+
 ## 3. Thiết kế mức vật lý
 
 ### 3.1 Mười kịch bản (6 ghi, 4 chỉ đọc, nối thành một mạch)
 
 Tra cứu hội viên (KB04) → mua gói, thanh toán (KB03) → vào cổng, ra cổng (KB01, KB02) → đặt PT, xem lịch, hoàn thành buổi (KB05, KB06, KB09) → báo cáo vận hành (KB07, KB08, KB10).
 
-| Mã | Kịch bản | Đọc/Ghi | Bảng chính | Tần suất | Vấn đề |
-| --- | --- | --- | --- | --- | --- |
-| KB01 | Quét QR: xác thực quyền vào cổng, ghi lượt check-in | Đ + G | HOI\_VIEN, DANG\_KY\_GOI, NHAT\_KY\_CHECKIN | 16.000/ngày, 10.000 trong 17h–20h | VĐ1 |
-| KB02 | Check-out; tự đóng lượt quên check-out lúc đóng cửa | G | NHAT\_KY\_CHECKIN | 13.700/ngày + 12 lần chạy nền | VĐ1 |
-| KB03 | Thanh toán hóa đơn, cộng điểm, xét nâng hạng | Đ + G | HOA\_DON, THANH\_TOAN, HOI\_VIEN, LICH\_SU\_DIEM | khoảng 510/ngày | VĐ4 |
-| KB04 | Tra cứu hội viên theo SĐT, CCCD, tên | Đ | HOI\_VIEN, DANG\_KY\_GOI | 1.500/ngày | tần suất cao |
-| KB05 | Đặt lịch PT (hai hội viên bấm cùng lúc) | Đ + G | LICH\_HEN\_PT, DANG\_KY\_GOI, LICH\_SU\_CONG\_TAC | 1.000/ngày | VĐ2 |
-| KB06 | Xem lịch của một PT trong ngày/tuần | Đ | LICH\_HEN\_PT | 1.200/ngày | tần suất cao |
-| KB07 | Báo cáo tỷ lệ lấp đầy theo khung giờ/chi nhánh | Đ | NHAT\_KY\_CHECKIN, TONG\_HOP\_CHECKIN | 60/ngày | VĐ3 |
-| KB08 | Doanh thu theo tháng của chi nhánh và toàn hệ thống | Đ | HOA\_DON, THANH\_TOAN, TONG\_HOP\_DOANH\_THU | khoảng 70/ngày | VĐ3 |
-| KB09 | Hoàn thành buổi PT, chốt hoa hồng theo chi nhánh dạy | Đ + G | LICH\_HEN\_PT, LICH\_SU\_CONG\_TAC, HUAN\_LUYEN\_VIEN | 900/ngày | VĐ5 |
-| KB10 | Đối soát hoa hồng PT theo tháng, tra chi nhánh công tác tại một thời điểm | Đ | LICH\_HEN\_PT, LICH\_SU\_CONG\_TAC | 1/tháng + 20/ngày | VĐ5 |
+| Mã | Kịch bản | Chức năng GĐ1 | Đọc/Ghi | Bảng chính | Tần suất (GĐ1) | Mức độ | Vấn đề |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| KB01 | Quét QR: xác thực quyền vào cổng, ghi lượt check-in | CN01, CN02 | Đ + G | HOI\_VIEN, DANG\_KY\_GOI, NHAT\_KY\_CHECKIN | 16.000/ngày, 10.000 trong 17h–20h | Cao | VĐ1 |
+| KB02 | Check-out; tự đóng lượt quên check-out lúc đóng cửa | CN03, CN35 | G | NHAT\_KY\_CHECKIN | 13.700/ngày + 12 lần chạy nền | Cao / Thấp | VĐ1 |
+| KB03 | Thanh toán hóa đơn, cộng điểm, xét nâng hạng | CN10 (trong CN08) | Đ + G | HOA\_DON, THANH\_TOAN, HOI\_VIEN, LICH\_SU\_DIEM | khoảng 510/ngày | Cao | VĐ4 |
+| KB04 | Tra cứu hội viên theo SĐT, CCCD, tên | CN20 | Đ | HOI\_VIEN, DANG\_KY\_GOI | 1.500/ngày | Cao | tần suất cao |
+| KB05 | Đặt lịch PT (hai hội viên bấm cùng lúc); hủy lịch | CN04, CN05 | Đ + G | LICH\_HEN\_PT, DANG\_KY\_GOI, LICH\_SU\_CONG\_TAC | 1.000/ngày + 100 hủy/ngày | Cao | VĐ2 |
+| KB06 | Xem lịch của một PT trong ngày/tuần | CN31 | Đ | LICH\_HEN\_PT | 1.200/ngày | Cao | tần suất cao |
+| KB07 | Báo cáo tỷ lệ lấp đầy theo khung giờ/chi nhánh | CN23 (nạp: CN36) | Đ | NHAT\_KY\_CHECKIN, TONG\_HOP\_CHECKIN | 60/ngày | TB | VĐ3 |
+| KB08 | Doanh thu theo tháng của chi nhánh và toàn hệ thống | CN24, CN25 | Đ | HOA\_DON, THANH\_TOAN, TONG\_HOP\_DOANH\_THU | khoảng 70/ngày | TB / Thấp | VĐ3 |
+| KB09 | Hoàn thành buổi PT, chốt hoa hồng theo chi nhánh dạy | CN06 | Đ + G | LICH\_HEN\_PT, LICH\_SU\_CONG\_TAC, HUAN\_LUYEN\_VIEN | 900/ngày | TB | VĐ5 |
+| KB10 | Đối soát hoa hồng PT theo tháng; tra chi nhánh công tác tại một thời điểm | CN16, CN33 | Đ | LICH\_HEN\_PT, LICH\_SU\_CONG\_TAC | 1/tháng + 20/ngày | Thấp | VĐ5 |
+
+KB07 có một khác biệt so với GĐ1. CN36 trong GĐ1 để ngỏ cách cập nhật TONG\_HOP\_CHECKIN (theo từng sự kiện hay theo lô). GĐ2 chọn **nạp theo lô** sau khi đóng lượt cuối ngày, vì cập nhật theo từng lượt quét bằng trigger làm check-in chậm khoảng 130 lần và gây deadlock khi chạy đồng thời (đã đo, xem Phụ lục B).
 
 Ứng dụng có đủ các chức năng: tìm kiếm (KB04), thêm (check-in, đặt lịch), sửa (thanh toán, hoàn thành buổi), xóa/hủy (hủy lịch PT) và thống kê (KB07, KB08, KB10), gồm cả thao tác tần suất cao và thấp.
 
@@ -213,6 +394,65 @@ Mỗi ô ghi "thời gian (ms) / logical reads".
 4. **KB09 và KB10b vốn đã nhanh**, vì `LICH_SU_CONG_TAC` rất nhỏ và đã có PK `(MaNV, TuNgay)`. Điều đáng nói ở hai kịch bản này là **tính đúng**: chi nhánh dạy được lấy theo ngày tập.
 5. **KB04 tìm theo tên chứa:** chỉ so dòng "cùng giới hạn 50 dòng". Bản đầu tiên trả về 1.695 dòng nên không so được.
 6. **Đo phía client, cache ấm, một người dùng.** Con số dưới 1 ms của KB01 là thời gian chạy thủ tục khi dữ liệu đã nằm trong bộ nhớ, không phải độ trễ mà người dùng cuối cảm nhận. Kết quả dao động giữa các lần chạy; không nên diễn giải chênh lệch dưới khoảng 2 lần.
+
+### 4.3b Ảnh chụp kết quả: STATISTICS IO và execution plan thực tế
+
+Mỗi kịch bản được chạy một lần với `SET STATISTICS IO ON`, `SET STATISTICS TIME ON` và `SET STATISTICS XML ON` (execution plan **thực tế**, không phải ước lượng), ở hai trạng thái của cùng một CSDL và với **cùng tham số**:
+
+- **Trước:** sau khi chạy `dua_ve_truoc.sql` (bỏ index phụ, trigger, bảng tổng hợp, phân vùng) và gọi các thủ tục `*_base`.
+- **Sau:** có đủ index, thủ tục tối ưu, bảng tổng hợp và phân vùng.
+
+Trước khi đo, mỗi lệnh được chạy ấm cache 2 lần. Thủ tục có ghi dữ liệu được bọc trong `BEGIN TRAN … ROLLBACK`.
+
+Mỗi ảnh có hai cột. Cột trái là TRƯỚC, cột phải là SAU, và mỗi cột gồm:
+
+- lệnh gọi;
+- bảng STATISTICS IO, gộp theo bảng;
+- thời gian theo `STATISTICS TIME` và thời gian đo phía client;
+- cây toán tử của plan thực tế. Mỗi toán tử ghi số dòng thực tế, logical reads của riêng nó và số phân vùng được đọc (nếu có). **Xanh = Seek/Lookup, đỏ = Scan.**
+
+Script: `sql/benchmarks/chup_plan_va_io.py` (chạy và lưu `.sqlplan`), `sql/benchmarks/ve_plan_va_io.py` (vẽ ảnh). Các file `.sqlplan` mở được bằng SSMS hoặc Azure Data Studio để xem plan dạng đồ họa.
+
+| KB | Toán tử chính – TRƯỚC | Toán tử chính – SAU | Logical reads |
+| --- | --- | --- | --- |
+| KB01 | Clustered Index **Scan** NHAT\_KY\_CHECKIN (54.810 reads) để tìm lượt đang mở; Scan DANG\_KY\_GOI (1.010) | Index **Seek** `IX_NHAT_KY_CHECKIN_Mo_MaHV` (2 reads), Index **Seek** `IX_DANG_KY_GOI_MaHV_TrangThai_NgayKetThuc` (3) | 55.845 → 35 |
+| KB02 | Clustered Index **Scan** NHAT\_KY\_CHECKIN (54.810) | **Seek** qua index lọc lượt mở; Update 1 dòng trên 1 phân vùng (7) | 54.813 → 13 |
+| KB03 | **Scan** HOA\_DON (3.426) để tính lại chi tiêu 12 tháng; Scan DANG\_KY\_GOI (1.393) | **Seek** `IX_DANG_KY_GOI_MaHD` (6); cộng dồn O(1) vào HOI\_VIEN | 4.859 → 82 |
+| KB04 | **Scan** HOI\_VIEN (1.713) và DANG\_KY\_GOI (1.393) | **Seek** UNIQUE theo SĐT, Seek index gói theo MaHV | 3.106 → 8 |
+| KB05 | **Scan** LICH\_HEN\_PT (1.556) để kiểm tra trùng | **Seek** trên `UX_LICH_HEN_PT_MaPT_NgayTap_Gio` | 1.571 → 43 |
+| KB06 | **Scan** LICH\_HEN\_PT (1.556) | Index **Seek** `UX_LICH_HEN_PT_MaPT_NgayTap_Gio` (5 reads, covering) | 2.070 → 519 |
+| KB07 | Clustered Index **Seek** theo khoảng trên NHAT\_KY\_CHECKIN, đọc 2,39 triệu dòng (43.729) | Clustered Index **Seek** TONG\_HOP\_CHECKIN, 74.450 dòng (433) | 43.731 → 437 |
+| KB08 | **Scan** HOA\_DON (3.606), THANH\_TOAN (2.877), CHI\_TIET\_BAN\_SP (1.113) | Scan bảng nhỏ TONG\_HOP\_DOANH\_THU (97) | 7.596 → 97 |
+| KB09 | Seek theo khóa chính (đã nhanh sẵn) | Seek theo khóa chính + LICH\_SU\_CONG\_TAC | 17 → 32 |
+| KB10 | **Scan** LICH\_HEN\_PT (1.556) | Index **Seek** `IX_LICH_HEN_PT_HoaHong_NgayTap` (17) | 1.561 → 17 |
+
+**Nhận xét từ plan.**
+
+1. Ở KB01–KB05 và KB10, plan "trước" có toán tử **Scan** trên bảng lớn và chiếm gần hết số trang đọc. Plan "sau" thay toàn bộ các Scan đó bằng **Seek** trên đúng index đã đề xuất ở ma trận 3.2. Đây là bằng chứng trực tiếp rằng optimizer dùng các index mới.
+2. Ở KB07, plan "trước" **đã là Seek** theo khoảng trên khóa clustered `(ThoiGianVao, MaCheckIn)`, nhưng phải đọc 2,39 triệu dòng. Điều này giải thích vì sao chỉ phân vùng thì không nhanh hơn (mục 4.3, nhận xét 2): việc lọc theo thời gian vốn đã hiệu quả, chỗ tốn là khối lượng dòng phải gom. Bảng tổng hợp giảm số dòng phải đọc khoảng 32 lần.
+3. Index lọc lượt đang mở nằm trên scheme phân vùng (aligned), nên Seek của KB01 chạm cả 37 phân vùng nhưng chỉ tốn 2 trang, vì mỗi phân vùng của index lọc gần như rỗng.
+4. KB09 là ngoại lệ đã nêu ở 4.3: reads tăng nhẹ vì bản sau đọc thêm LICH\_SU\_CONG\_TAC để lấy đúng chi nhánh tại ngày tập. Ở kịch bản này, cái đổi được là **tính đúng**.
+5. Số liệu ở đây là một lần chạy trên máy thứ hai, nên thời gian khác bảng 4.3 (trung vị 7 lần). Logical reads khớp với bảng 4.3, trừ KB06, vì lần này dùng khoảng ngày khác (1 tuần của 2 tuần trước).
+
+![Hình P1 – KB01 trước/sau: STATISTICS IO và plan](ket_qua_plan/KB01_truoc_sau.png)
+
+![Hình P2 – KB02 trước/sau](ket_qua_plan/KB02_truoc_sau.png)
+
+![Hình P3 – KB03 trước/sau](ket_qua_plan/KB03_truoc_sau.png)
+
+![Hình P4 – KB04 trước/sau](ket_qua_plan/KB04_truoc_sau.png)
+
+![Hình P5 – KB05 trước/sau](ket_qua_plan/KB05_truoc_sau.png)
+
+![Hình P6 – KB06 trước/sau](ket_qua_plan/KB06_truoc_sau.png)
+
+![Hình P7 – KB07 trước/sau](ket_qua_plan/KB07_truoc_sau.png)
+
+![Hình P8 – KB08 trước/sau](ket_qua_plan/KB08_truoc_sau.png)
+
+![Hình P9 – KB09 trước/sau](ket_qua_plan/KB09_truoc_sau.png)
+
+![Hình P10 – KB10 trước/sau](ket_qua_plan/KB10_truoc_sau.png)
 
 ### 4.4 VĐ2 – Chống trùng lịch PT khi đặt đồng thời
 

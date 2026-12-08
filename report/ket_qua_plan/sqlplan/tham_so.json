@@ -1,0 +1,186 @@
+{
+ "KB01": {
+  "ten": "KB01 – Quét QR vào cổng (check-in)",
+  "ghi": true,
+  "base": [
+   "EXEC dbo.sp_CheckIn_base ?, 'CN01', NULL, ?",
+   [
+    "QR-FLH-0079999",
+    "2026-12-08T18:00:00"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_CheckIn ?, 'CN01', NULL, ?",
+   [
+    "QR-FLH-0079999",
+    "2026-12-08T18:00:00"
+   ]
+  ]
+ },
+ "KB02": {
+  "ten": "KB02 – Check-out một hội viên",
+  "ghi": true,
+  "base": [
+   "EXEC dbo.sp_CheckOut_base ?, ?",
+   [
+    "HV000018",
+    "2026-12-08T18:00:00"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_CheckOut ?, ?",
+   [
+    "HV000018",
+    "2026-12-08T18:00:00"
+   ]
+  ]
+ },
+ "KB03": {
+  "ten": "KB03 – Thanh toán hóa đơn, cộng điểm, xét hạng",
+  "ghi": true,
+  "base": [
+   "EXEC dbo.sp_ThanhToan_base ?, N'VNPay', NULL, ?",
+   [
+    "HD0220001",
+    "2026-12-08T18:00:00"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_ThanhToanHoaDon ?, N'VNPay', NULL, ?",
+   [
+    "HD0220001",
+    "2026-12-08T18:00:00"
+   ]
+  ]
+ },
+ "KB04": {
+  "ten": "KB04 – Tra cứu hội viên theo SĐT",
+  "ghi": false,
+  "base": [
+   "EXEC dbo.sp_TimHoiVien_base 'SDT', ?",
+   [
+    "0800040000"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_TimHoiVien 'SDT', ?",
+   [
+    "0800040000"
+   ]
+  ]
+ },
+ "KB05": {
+  "ten": "KB05 – Đặt lịch PT (kiểm tra trùng, trừ buổi)",
+  "ghi": true,
+  "base": [
+   "EXEC dbo.sp_DatLichPT_base ?, ?, ?, '10:00:00', ?",
+   [
+    "DK0000247",
+    "NV0001",
+    "2026-12-09",
+    "2026-12-08T18:00:00"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_DatLichPT ?, ?, ?, '10:00:00', ?",
+   [
+    "DK0000247",
+    "NV0001",
+    "2026-12-09",
+    "2026-12-08T18:00:00"
+   ]
+  ]
+ },
+ "KB06": {
+  "ten": "KB06 – Lịch của một PT trong 1 tuần",
+  "ghi": false,
+  "base": [
+   "EXEC dbo.sp_LichCuaPT_base ?, ?, ?",
+   [
+    "NV0021",
+    "2026-11-24",
+    "2026-11-30"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_LichCuaPT ?, ?, ?",
+   [
+    "NV0021",
+    "2026-11-24",
+    "2026-11-30"
+   ]
+  ]
+ },
+ "KB07": {
+  "ten": "KB07 – Báo cáo lấp đầy 12 tháng, mọi chi nhánh",
+  "ghi": false,
+  "base": [
+   "EXEC dbo.sp_BaoCaoLapDay_base ?, ?",
+   [
+    "2025-12-01",
+    "2026-12-01"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_BaoCaoLapDay ?, ?",
+   [
+    "2025-12-01",
+    "2026-12-01"
+   ]
+  ]
+ },
+ "KB08": {
+  "ten": "KB08 – Doanh thu 12 tháng, toàn hệ thống",
+  "ghi": false,
+  "base": [
+   "EXEC dbo.sp_DoanhThuThang_base ?, ?",
+   [
+    "2025-12-01",
+    "2026-12-01"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_DoanhThuThang ?, ?",
+   [
+    "2025-12-01",
+    "2026-12-01"
+   ]
+  ]
+ },
+ "KB09": {
+  "ten": "KB09 – Hoàn thành buổi PT, chốt chi nhánh dạy và hoa hồng",
+  "ghi": true,
+  "pre": [
+   "UPDATE dbo.LICH_HEN_PT SET TrangThaiLich = N'Đã đặt', TyLeHoaHongChot = NULL, TienHoaHongPT = NULL WHERE MaLichHen = ?",
+   [
+    "LH0000013"
+   ]
+  ],
+  "base": [
+   "EXEC dbo.sp_HoanThanhBuoiPT_base ?, ?",
+   [
+    "LH0000013",
+    "2026-12-08T18:00:00"
+   ]
+  ],
+  "new": [
+   "EXEC dbo.sp_HoanThanhBuoiPT ?, ?",
+   [
+    "LH0000013",
+    "2026-12-08T18:00:00"
+   ]
+  ]
+ },
+ "KB10": {
+  "ten": "KB10 – Đối soát hoa hồng PT tháng 2025-08",
+  "ghi": false,
+  "base": [
+   "EXEC dbo.sp_DoiSoatHoaHong_base '2025-08-01'",
+   []
+  ],
+  "new": [
+   "EXEC dbo.sp_DoiSoatHoaHong '2025-08-01'",
+   []
+  ]
+ }
+}
