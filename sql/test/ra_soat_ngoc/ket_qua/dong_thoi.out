@@ -1,0 +1,4 @@
+khong trigger: 8 luong x 30 lan = 240 lenh -> ok 240, deadlock 0, loi khac 0, 0.1 s
+co trigger lan 1: 8 luong x 30 lan = 240 lenh -> ok 30, deadlock 210, loi khac 0, 34.3 s
+co trigger lan 2: 8 luong x 30 lan = 240 lenh -> ok 27, deadlock 213, loi khac 0, 24.4 s
+co trigger lan 3: 8 luong x 30 lan = 240 lenh -> ok 30, deadlock 210, loi khac 0, 24.1 s

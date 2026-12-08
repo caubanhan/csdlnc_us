@@ -1,0 +1,58 @@
+[
+ [
+  "Chi nhánh (`CHI_NHANH`)",
+  12
+ ],
+ [
+  "Nhân viên (`NHAN_VIEN`)",
+  168
+ ],
+ [
+  "Lịch sử công tác (`LICH_SU_CONG_TAC`)",
+  248
+ ],
+ [
+  "Hội viên (`HOI_VIEN`)",
+  80000
+ ],
+ [
+  "Hóa đơn (`HOA_DON`)",
+  220600
+ ],
+ [
+  "Thanh toán (`THANH_TOAN`)",
+  224034
+ ],
+ [
+  "Đăng ký gói (`DANG_KY_GOI`)",
+  110600
+ ],
+ [
+  "Chi tiết bán sản phẩm (`CHI_TIET_BAN_SP`)",
+  157667
+ ],
+ [
+  "Lịch hẹn PT (`LICH_HEN_PT`)",
+  105767
+ ],
+ [
+  "Lịch sử điểm (`LICH_SU_DIEM`)",
+  168028
+ ],
+ [
+  "Lịch sử xét hạng (`LICH_SU_XET_HANG`)",
+  15733
+ ],
+ [
+  "Nhật ký check-in (`NHAT_KY_CHECKIN`)",
+  3000000
+ ],
+ [
+  "Tổng hợp check-in (`TONG_HOP_CHECKIN`)",
+  138584
+ ],
+ [
+  "Tổng hợp doanh thu (`TONG_HOP_DOANH_THU`)",
+  15447
+ ]
+]

@@ -1,0 +1,20 @@
+== A. Index va noi luu tru sau 03_partition
+name type_desc KieuLuuTru DataSpace filter_definition
+---- --------- ---------- --------- -----------------
+PK_NHAT_KY_CHECKIN CLUSTERED PARTITION_SCHEME ps_CheckIn_TheoThang NULL
+SoPhanVung MocDau MocCuoi
+---------- ------ -------
+36 2025-02-01 2028-01-01
+== B. KB07: tinh doc lap cung dinh nghia (giao khung gio) roi so voi TONG_HOP_CHECKIN
+SoKhungDocLap SoKhungNgoc SoKhungLech KhungChiCoNguoiDangTap
+------------- ----------- ----------- ----------------------
+141551 141551 0 9307
+== C. "Toi da" thuc su (dinh dong thoi trong gio) so voi so cua Ngoc (dem moi nguoi co mat trong gio)
+SoKhungSoSanh SoKhungNgocCaoHon TB_Ngoc TB_DinhThat Max_Ngoc Max_DinhThat
+------------- ----------------- ------- ----------- -------- ------------
+25068 24700 118.40 92.92 588 691
+== D. KB08: tong bang tong hop so voi hoa don goc
+HoaDonGoc BangTongHop SoNgayCNLech SoDongAm
+--------- ----------- ------------ --------
+401626870675.00 401626870675.00 0 0
+35.98 s

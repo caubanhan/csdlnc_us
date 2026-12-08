@@ -1,0 +1,81 @@
+{
+ "phase": "new",
+ "A": {
+  "luong": 8,
+  "ket_qua": {
+   "Thành công": 1,
+   "Lỗi": 7
+  },
+  "so_lich_cung_pt_cung_gio_trong_bang": 1
+ },
+ "A_bat_bien": {
+  "khung_gio_bi_dat_hon_1_lan": 0,
+  "goi_am_buoi": 0,
+  "goi_lech_so_buoi_voi_lich": 1
+ },
+ "B": {
+  "luong": 8,
+  "ket_qua": {
+   "Thành công": 1,
+   "Lỗi": 7
+  },
+  "so_lich_tao_ra_cho_goi_con_1_buoi": 1,
+  "so_buoi_con_lai_sau": 0
+ },
+ "B_bat_bien": {
+  "khung_gio_bi_dat_hon_1_lan": 0,
+  "goi_am_buoi": 0,
+  "goi_lech_so_buoi_voi_lich": 0
+ },
+ "C_hoan_thanh_trung": {
+  "luong": 6,
+  "ket_qua": {
+   "Đã hoàn thành": 1,
+   "Lỗi": 5
+  }
+ },
+ "D_hon_hop": {
+  "luong": 16,
+  "vong_moi_luong": 40,
+  "dem": {
+   "Thành công": 180,
+   "Lỗi: Hội viên đã có buổi PT khác trong k": 46,
+   "huy_Đã hủy": 124,
+   "huy_Lỗi": 7,
+   "Lỗi: Trùng lịch: PT đã có buổi trong khu": 274,
+   "Lỗi: Gói đã hết buổi PT": 9
+  },
+  "loi_sql": 0,
+  "mau_loi": []
+ },
+ "D_bat_bien": {
+  "khung_gio_bi_dat_hon_1_lan": 0,
+  "goi_am_buoi": 0,
+  "goi_lech_so_buoi_voi_lich": 0
+ },
+ "E_hai_goi_cung_hoi_vien": {
+  "vong": 8,
+  "thanh_cong_moi_vong": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "gio_hoi_vien_bi_dat_hon_1_lan": 0
+ },
+ "F_dat_huy_cung_goi": {
+  "luong": 8,
+  "dem": {
+   "dat_Thành công": 28,
+   "dat_loi": 72,
+   "huy_Đã hủy": 25
+  },
+  "loi_sql": 0,
+  "mau_loi": [],
+  "goi_lech_so_buoi_voi_lich": 0
+ }
+}

@@ -1,0 +1,93 @@
+== 1. Quy mô
+Bang SoDong
+---- ------
+HOI_VIEN 80000
+DANG_KY_GOI 110000
+CHI_TIET_BAN_SP 157667
+LICH_HEN_PT 120000
+NHAT_KY_CHECKIN 3000000
+HOA_DON 220000
+== 2. Ty le check-in 17h-20h (tren tong)
+PhanTram1720
+------------
+60.02
+== 3. Luot dang mo (ThoiGianRa NULL) theo ngay & ket qua
+Ngay KetQuaXacThuc SoLuot
+---- ------------- ------
+2026-11-27 Từ chối 548
+2026-11-28 Từ chối 666
+2026-11-28 Hợp lệ 3500
+SoLuotRaNullTuChoi
+------------------
+89651
+== 4. TenDV khop LoaiDichVu
+LoaiDichVu SoGoi KhongKhopTenDV
+---------- ----- --------------
+Gym 3 0
+PT 1-1 3 0
+Spa 2 0
+Yoga 2 0
+== 5. Phan bo check-in theo thang (10 thang cuoi)
+Thang SoLuot
+----- ------
+2026-11 323606
+2026-10 244617
+2026-09 191501
+2026-08 174758
+2026-07 160819
+2026-06 146477
+2026-05 142608
+2026-04 133155
+2026-03 131900
+2026-02 115079
+ThangItNhat ThangNhieuNhat
+----------- --------------
+26446 323606
+== 6. Check-in sau gio dong cua / truoc gio mo cua (luot hop le)
+RaSauGioDong VaoTruocGioMo
+------------ -------------
+81358 0
+== 7. Mot hoi vien co 2 luot hop le chong thoi gian
+SoCapChong
+----------
+241111
+== 8. Khu Spa o chi nhanh khong co Spa
+SoLuot
+------
+249454
+== 9. Hoi vien bi khoa van check-in hop le
+ 
+-
+56630
+== 10. Lich PT trung (PT, ngay, gio) con hieu luc
+SoNhomTrung SoLich
+----------- ------
+8840 18515
+== 11. MaCNDay khong khop chi nhanh cong tac cua PT ngay tap
+SoLichSaiCN
+-----------
+0
+== 12. SoBuoiPTConLai = TongBuoi - so buoi da dung (khong tinh Huy)?
+TongGoiPT SoGoiKhop DungQuaSoBuoi
+--------- --------- -------------
+23803 1316 0
+== 13. Diem/hang hoi vien khop lich su va hoa don?
+TongHV DiemKhopLichSu ChiTieuKhopHoaDon
+------ -------------- -----------------
+80000 50 163
+== 14. SoDuSauGD la so du luy ke dung?
+TongGD KhopLuyKe
+------ ---------
+107800 82051
+== 15. Tong hoa don = tong chi tiet?
+HoaDonLech
+----------
+0
+== 16. Hoa don co hon 1 hoa don cho, trang thai
+TrangThaiHD LoaiHoaDon  
+----------- ---------- -
+Đã thanh toán Gói 99000
+Đã thanh toán Hỗn hợp 8800
+Đã thanh toán Sản phẩm 108166
+Hủy Hỗn hợp 2200
+Hủy Sản phẩm 1834

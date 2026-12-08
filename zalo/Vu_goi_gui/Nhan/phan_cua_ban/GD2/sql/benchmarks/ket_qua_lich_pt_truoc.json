@@ -1,0 +1,29 @@
+{
+ "phase": "base",
+ "A": {
+  "luong": 8,
+  "ket_qua": {
+   "Thành công": 8
+  },
+  "so_lich_cung_pt_cung_gio_trong_bang": 8
+ },
+ "A_bat_bien": {
+  "khung_gio_bi_dat_hon_1_lan": 1,
+  "goi_am_buoi": 0,
+  "goi_lech_so_buoi_voi_lich": 1
+ },
+ "B": {
+  "luong": 8,
+  "ket_qua": {
+   "Thành công": 1,
+   "ERR:23000": 7
+  },
+  "so_lich_tao_ra_cho_goi_con_1_buoi": 8,
+  "so_buoi_con_lai_sau": 0
+ },
+ "B_bat_bien": {
+  "khung_gio_bi_dat_hon_1_lan": 1,
+  "goi_am_buoi": 0,
+  "goi_lech_so_buoi_voi_lich": 0
+ }
+}

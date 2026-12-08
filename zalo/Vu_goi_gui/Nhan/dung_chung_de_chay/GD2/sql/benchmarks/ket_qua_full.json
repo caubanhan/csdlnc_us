@@ -1,0 +1,542 @@
+[
+ {
+  "phep_do": "KB01 check-in",
+  "trung_vi_ms": 37.73,
+  "nho_nhat_ms": 34.09,
+  "logical_reads": 55835,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB02 check-out 1 hội viên",
+  "trung_vi_ms": 59.94,
+  "nho_nhat_ms": 48.41,
+  "logical_reads": 54800,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB02 tự đóng lượt cuối ngày (CN01)",
+  "trung_vi_ms": 61.01,
+  "nho_nhat_ms": 52.24,
+  "logical_reads": 56086,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB03 thanh toán hóa đơn + điểm/hạng",
+  "trung_vi_ms": 49.89,
+  "nho_nhat_ms": 49.43,
+  "logical_reads": 4864,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tra cứu theo SĐT",
+  "trung_vi_ms": 14.72,
+  "nho_nhat_ms": 14.51,
+  "logical_reads": 3106,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tra cứu theo CCCD",
+  "trung_vi_ms": 15.17,
+  "nho_nhat_ms": 14.77,
+  "logical_reads": 3106,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tên bắt đầu bằng 'Nguyễn Văn A'",
+  "trung_vi_ms": 26.86,
+  "nho_nhat_ms": 26.48,
+  "logical_reads": 5892,
+  "so_dong": 3,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tên chứa 'Bình'",
+  "trung_vi_ms": 11188.81,
+  "nho_nhat_ms": 10950.49,
+  "logical_reads": 2362848,
+  "so_dong": 1695,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tên chứa 'Bình' (cùng giới hạn 50 dòng)",
+  "trung_vi_ms": 219.35,
+  "nho_nhat_ms": 214.84,
+  "logical_reads": 309981,
+  "so_dong": 50,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 1 tháng, 1 chi nhánh",
+  "trung_vi_ms": 36.09,
+  "nho_nhat_ms": 33.14,
+  "logical_reads": 8242,
+  "so_dong": 527,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 3 tháng, mọi chi nhánh",
+  "trung_vi_ms": 687.91,
+  "nho_nhat_ms": 667.58,
+  "logical_reads": 19540,
+  "so_dong": 18768,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 12 tháng, mọi chi nhánh",
+  "trung_vi_ms": 1498.01,
+  "nho_nhat_ms": 1490.05,
+  "logical_reads": 39105,
+  "so_dong": 74440,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB08 doanh thu 1 tháng, 1 chi nhánh",
+  "trung_vi_ms": 26.16,
+  "nho_nhat_ms": 24.76,
+  "logical_reads": 7596,
+  "so_dong": 2,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB08 doanh thu 12 tháng, toàn hệ thống",
+  "trung_vi_ms": 138.15,
+  "nho_nhat_ms": 129.34,
+  "logical_reads": 7596,
+  "so_dong": 288,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB10 đối soát hoa hồng 1 tháng (2025-08)",
+  "trung_vi_ms": 8.65,
+  "nho_nhat_ms": 7.43,
+  "logical_reads": 1548,
+  "so_dong": 120,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB10 chi nhánh công tác của 1 PT tại 1 ngày",
+  "trung_vi_ms": 0.17,
+  "nho_nhat_ms": 0.12,
+  "logical_reads": 2,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB05 đặt lịch PT (1 buổi, có kiểm tra và trừ buổi)",
+  "trung_vi_ms": 6.86,
+  "nho_nhat_ms": 5.91,
+  "logical_reads": 1561,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB06 lịch của 1 PT, 2 tháng gần nhất",
+  "trung_vi_ms": 31.0,
+  "nho_nhat_ms": 29.16,
+  "logical_reads": 4637,
+  "so_dong": 537,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB06 lịch của 1 PT, 1 tuần",
+  "trung_vi_ms": 24.39,
+  "nho_nhat_ms": 23.56,
+  "logical_reads": 4401,
+  "so_dong": 80,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB09 hoàn thành buổi PT, chốt chi nhánh dạy và hoa hồng",
+  "trung_vi_ms": 0.4,
+  "nho_nhat_ms": 0.33,
+  "logical_reads": 18,
+  "so_dong": 1,
+  "stage": "truoc",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB01 check-in",
+  "trung_vi_ms": 59.34,
+  "nho_nhat_ms": 53.3,
+  "logical_reads": 53299,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB02 check-out 1 hội viên",
+  "trung_vi_ms": 73.01,
+  "nho_nhat_ms": 67.83,
+  "logical_reads": 51692,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB02 tự đóng lượt cuối ngày (CN01)",
+  "trung_vi_ms": 73.25,
+  "nho_nhat_ms": 71.34,
+  "logical_reads": 53550,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB03 thanh toán hóa đơn + điểm/hạng",
+  "trung_vi_ms": 53.82,
+  "nho_nhat_ms": 52.56,
+  "logical_reads": 4864,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tra cứu theo SĐT",
+  "trung_vi_ms": 16.65,
+  "nho_nhat_ms": 16.2,
+  "logical_reads": 3106,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tra cứu theo CCCD",
+  "trung_vi_ms": 16.7,
+  "nho_nhat_ms": 16.25,
+  "logical_reads": 3106,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tên bắt đầu bằng 'Nguyễn Văn A'",
+  "trung_vi_ms": 30.33,
+  "nho_nhat_ms": 29.4,
+  "logical_reads": 5892,
+  "so_dong": 3,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tên chứa 'Bình'",
+  "trung_vi_ms": 11024.55,
+  "nho_nhat_ms": 10682.18,
+  "logical_reads": 2362848,
+  "so_dong": 1695,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB04 tên chứa 'Bình' (cùng giới hạn 50 dòng)",
+  "trung_vi_ms": 210.69,
+  "nho_nhat_ms": 200.85,
+  "logical_reads": 309986,
+  "so_dong": 50,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 1 tháng, 1 chi nhánh",
+  "trung_vi_ms": 81.74,
+  "nho_nhat_ms": 54.58,
+  "logical_reads": 8246,
+  "so_dong": 527,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 3 tháng, mọi chi nhánh",
+  "trung_vi_ms": 1220.03,
+  "nho_nhat_ms": 843.19,
+  "logical_reads": 19536,
+  "so_dong": 18768,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 12 tháng, mọi chi nhánh",
+  "trung_vi_ms": 2170.05,
+  "nho_nhat_ms": 2147.97,
+  "logical_reads": 37518,
+  "so_dong": 74440,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB08 doanh thu 1 tháng, 1 chi nhánh",
+  "trung_vi_ms": 26.16,
+  "nho_nhat_ms": 23.77,
+  "logical_reads": 7596,
+  "so_dong": 2,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB08 doanh thu 12 tháng, toàn hệ thống",
+  "trung_vi_ms": 133.41,
+  "nho_nhat_ms": 126.36,
+  "logical_reads": 7596,
+  "so_dong": 288,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB10 đối soát hoa hồng 1 tháng (2025-08)",
+  "trung_vi_ms": 8.34,
+  "nho_nhat_ms": 7.32,
+  "logical_reads": 1549,
+  "so_dong": 120,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB10 chi nhánh công tác của 1 PT tại 1 ngày",
+  "trung_vi_ms": 0.2,
+  "nho_nhat_ms": 0.15,
+  "logical_reads": 2,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB05 đặt lịch PT (1 buổi, có kiểm tra và trừ buổi)",
+  "trung_vi_ms": 6.27,
+  "nho_nhat_ms": 6.01,
+  "logical_reads": 1561,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB06 lịch của 1 PT, 2 tháng gần nhất",
+  "trung_vi_ms": 31.31,
+  "nho_nhat_ms": 29.19,
+  "logical_reads": 4637,
+  "so_dong": 537,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB06 lịch của 1 PT, 1 tuần",
+  "trung_vi_ms": 23.57,
+  "nho_nhat_ms": 21.47,
+  "logical_reads": 4401,
+  "so_dong": 80,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB09 hoàn thành buổi PT, chốt chi nhánh dạy và hoa hồng",
+  "trung_vi_ms": 0.39,
+  "nho_nhat_ms": 0.33,
+  "logical_reads": 18,
+  "so_dong": 1,
+  "stage": "phan_vung",
+  "variant": "base"
+ },
+ {
+  "phep_do": "KB01 check-in",
+  "trung_vi_ms": 0.2,
+  "nho_nhat_ms": 0.18,
+  "logical_reads": 35,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB02 check-out 1 hội viên",
+  "trung_vi_ms": 0.13,
+  "nho_nhat_ms": 0.13,
+  "logical_reads": 16,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB02 tự đóng lượt cuối ngày (CN01)",
+  "trung_vi_ms": 7.75,
+  "nho_nhat_ms": 6.35,
+  "logical_reads": 4380,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB03 thanh toán hóa đơn + điểm/hạng",
+  "trung_vi_ms": 0.84,
+  "nho_nhat_ms": 0.6,
+  "logical_reads": 107,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB04 tra cứu theo SĐT",
+  "trung_vi_ms": 0.08,
+  "nho_nhat_ms": 0.07,
+  "logical_reads": 8,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB04 tra cứu theo CCCD",
+  "trung_vi_ms": 0.1,
+  "nho_nhat_ms": 0.08,
+  "logical_reads": 8,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB04 tên bắt đầu bằng 'Nguyễn Văn A'",
+  "trung_vi_ms": 0.14,
+  "nho_nhat_ms": 0.13,
+  "logical_reads": 18,
+  "so_dong": 3,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB04 tên chứa 'Bình'",
+  "trung_vi_ms": 1.21,
+  "nho_nhat_ms": 1.05,
+  "logical_reads": 208,
+  "so_dong": 50,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB04 tên chứa 'Bình' (cùng giới hạn 50 dòng)",
+  "trung_vi_ms": 0.98,
+  "nho_nhat_ms": 0.96,
+  "logical_reads": 208,
+  "so_dong": 50,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 1 tháng, 1 chi nhánh",
+  "trung_vi_ms": 3.78,
+  "nho_nhat_ms": 3.58,
+  "logical_reads": 87,
+  "so_dong": 527,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 3 tháng, mọi chi nhánh",
+  "trung_vi_ms": 38.94,
+  "nho_nhat_ms": 38.22,
+  "logical_reads": 152,
+  "so_dong": 18768,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB07 lấp đầy 12 tháng, mọi chi nhánh",
+  "trung_vi_ms": 136.64,
+  "nho_nhat_ms": 132.6,
+  "logical_reads": 436,
+  "so_dong": 74440,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB08 doanh thu 1 tháng, 1 chi nhánh",
+  "trung_vi_ms": 0.75,
+  "nho_nhat_ms": 0.72,
+  "logical_reads": 95,
+  "so_dong": 2,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB08 doanh thu 12 tháng, toàn hệ thống",
+  "trung_vi_ms": 8.69,
+  "nho_nhat_ms": 8.53,
+  "logical_reads": 95,
+  "so_dong": 288,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB10 đối soát hoa hồng 1 tháng (2025-08)",
+  "trung_vi_ms": 1.34,
+  "nho_nhat_ms": 1.23,
+  "logical_reads": 18,
+  "so_dong": 120,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB10 chi nhánh công tác của 1 PT tại 1 ngày",
+  "trung_vi_ms": 0.11,
+  "nho_nhat_ms": 0.09,
+  "logical_reads": 2,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB05 đặt lịch PT (1 buổi, có kiểm tra và trừ buổi)",
+  "trung_vi_ms": 0.2,
+  "nho_nhat_ms": 0.18,
+  "logical_reads": 42,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB06 lịch của 1 PT, 2 tháng gần nhất",
+  "trung_vi_ms": 2.1,
+  "nho_nhat_ms": 2.03,
+  "logical_reads": 3436,
+  "so_dong": 537,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB06 lịch của 1 PT, 1 tuần",
+  "trung_vi_ms": 0.43,
+  "nho_nhat_ms": 0.42,
+  "logical_reads": 515,
+  "so_dong": 80,
+  "stage": "sau",
+  "variant": "new"
+ },
+ {
+  "phep_do": "KB09 hoàn thành buổi PT, chốt chi nhánh dạy và hoa hồng",
+  "trung_vi_ms": 0.3,
+  "nho_nhat_ms": 0.28,
+  "logical_reads": 37,
+  "so_dong": 1,
+  "stage": "sau",
+  "variant": "new"
+ }
+]
